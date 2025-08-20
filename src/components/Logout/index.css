@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.logout-button {
+  background-color: #f8fafc;
+  color: #2b2c49;
+  font-size: 12px;
+  font-family: 'Roboto';
+  font-weight: 400;
+  padding: 8px;
+  border-width: 0;
+  border-radius: 8px;
+}
+@media screen and (min-width: 768px) {
+   .logout-button {
+    padding: 10px;
+    font-size: 14px;
+   }
+}

@@ -1,0 +1,25 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app-card {
+  background-image: linear-gradient(to bottom, #2b2c49, #b5b9ff);
+  padding: 50px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  height: 200px;
+}
+@media screen and (min-width: 768px) {
+  .app-card {
+    max-width: 800px;
+    max-height: 400px;
+  }
+}
